@@ -2,10 +2,10 @@
 
 Self-hosted Uptime Kuma (`status.zfnd.org`) running on Google Cloud Run with Cloud SQL MySQL persistence and monitors managed as code in `kuma-config/kuma.yaml`.
 
-## Control-Plane Repos
+## Infrastructure Boundary
 
-- Infrastructure resources (Cloud SQL `monitoring-db-v2`, load balancer, NEGs, Secret Manager secret containers, and IAM) live in `ZcashFoundation/zf-platform` (`tofu/services/`).
-- GCP projects, Shared VPCs, and Workload Identity Federation live in `ZcashFoundation/zfnd-gcp-foundation`.
+- Infrastructure resources (Cloud SQL `monitoring-db-v2`, load balancer, NEGs, Secret Manager secret containers, and IAM) are managed separately in internal platform IaC.
+- GCP projects, Shared VPCs, and Workload Identity Federation are managed separately in internal foundation IaC.
 
 ## Workflows
 
