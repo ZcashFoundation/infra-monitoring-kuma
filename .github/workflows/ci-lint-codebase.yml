@@ -6,7 +6,6 @@ on:
     paths:
       - '**/Dockerfile'
       - 'scripts/**'
-      - 'etc/litestream.yml'
       - .github/workflows/ci-lint-codebase.yml
 
   push:
