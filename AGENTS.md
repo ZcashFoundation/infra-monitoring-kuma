@@ -6,7 +6,7 @@ Self-hosted Uptime Kuma service running on Cloud Run (`uptime-kuma-v2`) with Clo
 
 - **`ZcashFoundation/zf-platform` (`tofu/services/`)**: Owns Cloud SQL (`monitoring-db-v2`), load balancer, NEGs, Secret Manager secret containers, and service IAM.
 - **`ZcashFoundation/zfnd-gcp-foundation`**: Owns project containers, Shared VPC (`zfnd-prod-net-0`, `zfnd-dev-net-0`), and WIF providers/service accounts.
-- This repo builds the container image, deploys Cloud Run revisions, and applies `kuma-config/kuma.yaml`.
+- This repository builds the container image, deploys Cloud Run revisions, and applies `kuma-config/kuma.yaml`.
 
 ## Rules
 
